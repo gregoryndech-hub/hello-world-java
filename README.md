@@ -1,2 +1,2 @@
-# hello-world-python-0.0.2-release
+# hello-world-java-0.0.2-release
 Projet test java
